@@ -72,8 +72,8 @@ modules:
       - type: git
         url: https://github.com/Chnapy/PKVault
         disable-submodules: true
-        tag: v2.6.0
-        commit: 180f9bb866c4c8cb86941da144417ff7a488e70d
+        tag: v2.6.1
+        commit: 26a3c70a441abdc1c81f6f47f1bc7376e7a6376f
       - desktop-nuget-sources-linux-x64.json
       - desktop-nuget-sources-linux-arm64.json
       - frontend-npm-sources.json
